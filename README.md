@@ -2,6 +2,10 @@
 
 # Laravel Rust Trustpilot
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-trustpilot/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-trustpilot/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-trustpilot/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square)](LICENSE.md)
+
 Trustpilot REST API client for [Laravel for Rust](https://laravel.com/rust): business units, reviews (public and private), replies, invitations and tags. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-trustpilot](https://github.com/jeffersongoncalves/laravel-trustpilot).
