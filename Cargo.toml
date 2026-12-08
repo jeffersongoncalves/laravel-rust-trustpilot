@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-trustpilot"
+name = "jeffersongoncalves-laravel-rust-trustpilot"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Trustpilot REST API client (reviews, invitations, replies, tags) 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-trustpilot"
 keywords = ["laravel", "trustpilot", "reviews", "api-client"]
+
+[lib]
+name = "laravel_rust_trustpilot"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

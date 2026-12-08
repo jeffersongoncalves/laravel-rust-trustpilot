@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-trustpilot](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-trustpilot = "0.2"
+jeffersongoncalves-laravel-rust-trustpilot = "0.2"
 ```
 
 ```rust
