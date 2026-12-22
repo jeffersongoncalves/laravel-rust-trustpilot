@@ -12,7 +12,7 @@ keywords = ["laravel", "trustpilot", "reviews", "api-client"]
 name = "laravel_rust_trustpilot"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 serde_json = "1.0.154"
 
 [dev-dependencies]
