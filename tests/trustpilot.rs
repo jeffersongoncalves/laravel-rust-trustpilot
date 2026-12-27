@@ -109,8 +109,7 @@ async fn errors_carry_the_api_message() {
 
 #[tokio::test]
 async fn provider_reads_the_environment() {
-    let mut env = Env::default();
-    env.set(vec![(
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![(
         "TRUSTPILOT_BUSINESS_UNIT_ID".into(),
         "env-bu".into(),
     )]);
